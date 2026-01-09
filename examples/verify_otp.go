@@ -3,7 +3,7 @@ package examples
 import (
 	"fmt"
 
-	"github.com/authorizerdev/authorizer-go"
+	"github.com/localnerve/authorizer-go"
 )
 
 // VerifyOTPExample demonstrates how to use VerifyOTP function of authorizer sdk

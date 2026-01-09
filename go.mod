@@ -1,3 +1,3 @@
-module github.com/authorizerdev/authorizer-go
+module github.com/localnerve/authorizer-go
 
-go 1.17
+go 1.25

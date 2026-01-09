@@ -1,5 +1,7 @@
 # authorizer-go
 
+> This is a fork of [authorizer-go](https://github.com/authorizerdev/authorizer-go) with some additional features and bug fixes.
+
 Golang SDK for [authorizer.dev](https://authorizer.dev) server. This SDK will be handy to add API middleware where you can authorize your users. It will also empower you to perform various auth operations on authorizer server.
 
 For detailed explanation of each functions check official [docs](https://pkg.go.dev/github.com/authorizerdev/authorizer-go)

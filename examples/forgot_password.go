@@ -3,7 +3,7 @@ package examples
 import (
 	"fmt"
 
-	"github.com/authorizerdev/authorizer-go"
+	"github.com/localnerve/authorizer-go"
 )
 
 // ForgotPasswordInputExample demonstrates how to use ForgotPassword function of authorizer skd
